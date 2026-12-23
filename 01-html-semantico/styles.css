@@ -12,7 +12,7 @@ header{
     max-width: 400px;
     margin: 0 auto;
   }
-  
+
 main {
   max-width: 800px;
   margin: 0 auto;
@@ -24,14 +24,27 @@ section {
     margin-bottom: 16px;
     padding: 16px;
     color:#ffffff;
-    
 }
 
 section article {
     background-color: gray;
-    margin-bottom: 16px;
     padding: 16px;
     h3 {    
         color: black;
     }
 } 
+
+.proyectos-flex{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.proyectos-flex article {
+    flex: 1 1 260px;
+}
+
+.proyectos-flex h2 {
+    flex-basis: 100%;
+    margin: 0;
+}
